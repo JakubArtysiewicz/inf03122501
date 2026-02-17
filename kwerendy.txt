@@ -1,0 +1,1 @@
+SELECT wyroby.Rodzaj, wyroby.Nazwa, wyroby.Gramatura, wyroby.Cena WHERE wyroby.Rodzaj LIKE "INNE";
